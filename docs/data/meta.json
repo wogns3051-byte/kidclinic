@@ -1,10 +1,10 @@
 {
- "dentalCount": 14669,
+ "dentalCount": 14666,
  "dentalKids": 534,
- "updatedAt": "2026-12-01T00:01:54.959Z",
- "count": 15098,
- "withHours": 14660,
- "pedsCount": 3401,
+ "updatedAt": "2026-12-02T00:01:30.813Z",
+ "count": 15099,
+ "withHours": 14665,
+ "pedsCount": 3402,
  "regions": {
   "110000": {
    "name": "서울",
@@ -410,7 +410,7 @@
   "2027-12-25",
   "2027-12-27"
  ],
- "pharmCount": 25434,
- "pharmAt": "2026-11-24T00:35:32.622Z",
+ "pharmCount": 25430,
+ "pharmAt": "2026-12-02T00:03:49.028Z",
  "source": "건강보험심사평가원 병원정보서비스·의료기관별상세정보서비스"
 }
