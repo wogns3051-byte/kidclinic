@@ -1,10 +1,10 @@
 {
- "dentalCount": 14666,
+ "dentalCount": 14669,
  "dentalKids": 534,
- "updatedAt": "2026-12-02T00:01:30.813Z",
+ "updatedAt": "2026-12-03T00:01:31.230Z",
  "count": 15099,
- "withHours": 14665,
- "pedsCount": 3402,
+ "withHours": 14662,
+ "pedsCount": 3401,
  "regions": {
   "110000": {
    "name": "서울",
